@@ -14,6 +14,9 @@
 function registerSigma(dependencies, factory) {
   define("ipysigma", dependencies, function (...args) {
     const module = factory(...args);
+    // ipysigma stores graph coordinates in the Jupyter widget's CSS layout trait.
+    // This standalone page sizes the widget itself.
+    module.SigmaView.prototype.setLayout = function () {};
     module.SigmaView.prototype.bindRendererHandlers = function () {
       try {
         connectTimeline(this.graph, this.renderer);
@@ -305,7 +308,7 @@ registerSigma(["@jupyter-widgets/base"],(e=>(()=>{var t={4930:(e,t,n)=>{"use str
   "version_major": 2,
   "version_minor": 0,
   "state": {
-    "d790f9d997bf4cf291eb69e1e272a05b": {
+    "1b243269415c4d4288c5acea1fddcec9": {
       "model_name": "SigmaModel",
       "model_module": "ipysigma",
       "model_module_version": "^0.24.5",
@@ -19830,9 +19833,9 @@ registerSigma(["@jupyter-widgets/base"],(e=>(()=>{var t={4930:(e,t,n)=>{"use str
         "sync_key": null,
         "sync_targets": [
           "hover",
-          "camera",
           "selection",
-          "layout"
+          "layout",
+          "camera"
         ],
         "ui_settings": {
           "hideInfoPanel": false,
@@ -19928,7 +19931,7 @@ registerSigma(["@jupyter-widgets/base"],(e=>(()=>{var t={4930:(e,t,n)=>{"use str
         }
       }
     },
-    "ce0dc273c2294443b460fe429b0b6b00": {
+    "f428d6f2c90345cb99ecf3e3d322244c": {
       "model_name": "SigmaModel",
       "model_module": "ipysigma",
       "model_module_version": "^0.24.5",
@@ -71943,9 +71946,9 @@ registerSigma(["@jupyter-widgets/base"],(e=>(()=>{var t={4930:(e,t,n)=>{"use str
         "sync_key": null,
         "sync_targets": [
           "hover",
-          "camera",
           "selection",
-          "layout"
+          "layout",
+          "camera"
         ],
         "ui_settings": {
           "hideInfoPanel": true,
@@ -72069,7 +72072,7 @@ registerSigma(["@jupyter-widgets/base"],(e=>(()=>{var t={4930:(e,t,n)=>{"use str
   #window-stats { display: block; grid-column: 1 / -1; }
   #details article { border-top: 1px solid #d2ddeb; padding-top: 8px; margin-top: 12px; }
   a { color: #165b99; }
-  .ipysigma-layout-controls, .ipysigma-right-panel, .ipysigma-graph-description { display: none !important; }
+  .ipysigma-right-panel, .ipysigma-graph-description { display: none !important; }
   @media (max-width: 760px) { .workspace, .statistics { grid-template-columns: 1fr; } }
 </style>
 <main data-start-at-end="true">
@@ -72085,7 +72088,7 @@ registerSigma(["@jupyter-widgets/base"],(e=>(()=>{var t={4930:(e,t,n)=>{"use str
   <input id="time" aria-label="Date affichée" type="range" min="0" step="1" value="0" disabled>
   <div class="workspace">
     <div id="graph"><script type="application/vnd.jupyter.widget-view+json">
-{"version_major": 2, "version_minor": 0, "model_id": "ce0dc273c2294443b460fe429b0b6b00"}
+{"version_major": 2, "version_minor": 0, "model_id": "f428d6f2c90345cb99ecf3e3d322244c"}
 </script></div>
     <aside id="details"><h2>Détails</h2><p>Sélectionnez un compte ou un lien.</p></aside>
   </div>

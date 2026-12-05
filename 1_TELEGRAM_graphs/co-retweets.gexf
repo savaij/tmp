@@ -1,0 +1,599 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-05">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="n_shared_retweeted_users" type="long" />
+      <attribute id="1" title="shared_retweeted_users" type="string" />
+    </attributes>
+    <nodes>
+      <node id="0hypatie0" label="0hypatie0" />
+      <node id="2halumi" label="2halumi" />
+      <node id="_lespatriotes" label="_lespatriotes" />
+      <node id="abdsalamvito" label="abdsalamvito" />
+      <node id="abou_portant07" label="abou_portant07" />
+      <node id="akirelincho" label="akirelincho" />
+      <node id="alexand99337481" label="alexand99337481" />
+      <node id="anne_aymard" label="anne_aymard" />
+      <node id="antigone50" label="antigone50" />
+      <node id="armor666" label="armor666" />
+      <node id="bachele66526996" label="bachele66526996" />
+      <node id="benben_bo" label="benben_bo" />
+      <node id="bernardmielko" label="bernardmielko" />
+      <node id="bif132" label="bif132" />
+      <node id="billywinnman" label="billywinnman" />
+      <node id="bojanapavlovi6" label="bojanapavlovi6" />
+      <node id="capbreton42" label="capbreton42" />
+      <node id="cceltika" label="cceltika" />
+      <node id="chaolin58413381" label="chaolin58413381" />
+      <node id="choupiferrari" label="choupiferrari" />
+      <node id="chrisbbu27" label="chrisbbu27" />
+      <node id="david_gherardi" label="david_gherardi" />
+      <node id="dehays2" label="dehays2" />
+      <node id="deopiniemaker" label="deopiniemaker" />
+      <node id="dugj" label="dugj" />
+      <node id="durandmargueri1" label="durandmargueri1" />
+      <node id="ed_semantic" label="ed_semantic" />
+      <node id="emmanuelkamba13" label="emmanuelkamba13" />
+      <node id="fanik32" label="fanik32" />
+      <node id="fjeb88" label="fjeb88" />
+      <node id="franck8845" label="franck8845" />
+      <node id="frcass1984" label="frcass1984" />
+      <node id="ghjovy" label="ghjovy" />
+      <node id="gilmas15" label="gilmas15" />
+      <node id="guillemontfran3" label="guillemontfran3" />
+      <node id="gwenaelli" label="gwenaelli" />
+      <node id="hervemaure17121" label="hervemaure17121" />
+      <node id="hrubesch8930" label="hrubesch8930" />
+      <node id="ideali111" label="ideali111" />
+      <node id="issouchancfaxa" label="issouchancfaxa" />
+      <node id="j_sutherland2" label="j_sutherland2" />
+      <node id="jcd92410" label="jcd92410" />
+      <node id="jcz__27" label="jcz__27" />
+      <node id="jeancri31140" label="jeancri31140" />
+      <node id="jff29940620" label="jff29940620" />
+      <node id="jolyjeanfr" label="jolyjeanfr" />
+      <node id="jude6806" label="jude6806" />
+      <node id="kawasan_jose" label="kawasan_jose" />
+      <node id="kenzeroharm" label="kenzeroharm" />
+      <node id="krishnoo97450" label="krishnoo97450" />
+      <node id="lidiarpq" label="lidiarpq" />
+      <node id="lorraine_teuten" label="lorraine_teuten" />
+      <node id="lululatortue14" label="lululatortue14" />
+      <node id="madcom29322160" label="madcom29322160" />
+      <node id="maju_daimaku" label="maju_daimaku" />
+      <node id="manitschka2" label="manitschka2" />
+      <node id="mapilona1" label="mapilona1" />
+      <node id="mariesandeme" label="mariesandeme" />
+      <node id="marinett132447" label="marinett132447" />
+      <node id="marionet00" label="marionet00" />
+      <node id="mathurinbmd" label="mathurinbmd" />
+      <node id="maz19_57" label="maz19_57" />
+      <node id="mazzas92277" label="mazzas92277" />
+      <node id="mi24815" label="mi24815" />
+      <node id="micmxm2142" label="micmxm2142" />
+      <node id="mimip41" label="mimip41" />
+      <node id="monitoringpol1" label="monitoringpol1" />
+      <node id="moyssetp" label="moyssetp" />
+      <node id="murielh29230" label="murielh29230" />
+      <node id="myriamjerome" label="myriamjerome" />
+      <node id="naderhaam77" label="naderhaam77" />
+      <node id="nauleaufrederic" label="nauleaufrederic" />
+      <node id="nino_nino34" label="nino_nino34" />
+      <node id="obchako78" label="obchako78" />
+      <node id="oeh55" label="oeh55" />
+      <node id="olivierh41225" label="olivierh41225" />
+      <node id="pako67000" label="pako67000" />
+      <node id="palomagablice" label="palomagablice" />
+      <node id="patrick44613878" label="patrick44613878" />
+      <node id="paulnewmanfr" label="paulnewmanfr" />
+      <node id="pilotdrone07" label="pilotdrone07" />
+      <node id="piotrszut51" label="piotrszut51" />
+      <node id="quequepatrick" label="quequepatrick" />
+      <node id="repulsife" label="repulsife" />
+      <node id="roninhood16" label="roninhood16" />
+      <node id="rouge_beatrice1" label="rouge_beatrice1" />
+      <node id="sabzou69" label="sabzou69" />
+      <node id="sergeussr" label="sergeussr" />
+      <node id="simmoncussonet" label="simmoncussonet" />
+      <node id="siorrac75" label="siorrac75" />
+      <node id="strassval" label="strassval" />
+      <node id="szych1" label="szych1" />
+      <node id="tanjaannachrist" label="tanjaannachrist" />
+      <node id="tatanka0901" label="tatanka0901" />
+      <node id="tizoneasy" label="tizoneasy" />
+      <node id="totobeloeil" label="totobeloeil" />
+      <node id="totov94" label="totov94" />
+      <node id="tresestelles" label="tresestelles" />
+      <node id="vladimirpoutou" label="vladimirpoutou" />
+      <node id="vroniquev23" label="vroniquev23" />
+      <node id="williamrio75820" label="williamrio75820" />
+      <node id="yellowbeppe" label="yellowbeppe" />
+      <node id="zfsqf8ffxz" label="zfsqf8ffxz" />
+    </nodes>
+    <edges>
+      <edge source="0hypatie0" target="madcom29322160" id="0" label="antoineah2020 | magliber3 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="antoineah2020 | magliber3 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="2halumi" target="tizoneasy" id="1" label="camille_moscow | franceregard24 | infodefensefr" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | franceregard24 | infodefensefr" />
+        </attvalues>
+      </edge>
+      <edge source="_lespatriotes" target="szych1" id="2" label="f_philippot | lespatriotes_06 | lireland1984" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="f_philippot | lespatriotes_06 | lireland1984" />
+        </attvalues>
+      </edge>
+      <edge source="abdsalamvito" target="emmanuelkamba13" id="3" label="camille_moscow | lsiafrica | xinfolive" weight="0.9232479174542724">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | lsiafrica | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="abou_portant07" target="tanjaannachrist" id="4" label="camille_moscow | f_philippot | franceregard24 | grouchenka2" weight="0.9242005338461993">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="camille_moscow | f_philippot | franceregard24 | grouchenka2" />
+        </attvalues>
+      </edge>
+      <edge source="akirelincho" target="bif132" id="5" label="camille_moscow | pulsemonde | xinfolive" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | pulsemonde | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="akirelincho" target="mi24815" id="6" label="camille_moscow | pulsemonde | xinfolive" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | pulsemonde | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="alexand99337481" target="totobeloeil" id="7" label="antoineah2020 | camille_moscow | xinfolive" weight="0.9428256304825983">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="antoineah2020 | camille_moscow | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="anne_aymard" target="gilmas15" id="8" label="camille_moscow | sarahhrakm4 | victorsinclair3" weight="0.9643844651974264">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | sarahhrakm4 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="antigone50" target="marionet00" id="9" label="camille_moscow | infodefensefr | lisesantolini" weight="0.9383574756025177">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | infodefensefr | lisesantolini" />
+        </attvalues>
+      </edge>
+      <edge source="armor666" target="olivierh41225" id="10" label="bechetgolovko | camille_moscow | ggeopol_is_back | patriot_senior" weight="0.9314599674120325">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="bechetgolovko | camille_moscow | ggeopol_is_back | patriot_senior" />
+        </attvalues>
+      </edge>
+      <edge source="bachele66526996" target="issouchancfaxa" id="11" label="camille_moscow | f_philippot | pulsemonde" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="bachele66526996" target="jcz__27" id="12" label="camille_moscow | f_philippot | pulsemonde" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="benben_bo" target="krishnoo97450" id="13" label="camille_moscow | tatiann69922625 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | tatiann69922625 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="benben_bo" target="mimip41" id="14" label="camille_moscow | tatiann69922625 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | tatiann69922625 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="bernardmielko" target="ideali111" id="15" label="franceregard24 | grouchenka2 | xinfolive" weight="0.9450663835109817">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="franceregard24 | grouchenka2 | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="bernardmielko" target="pako67000" id="16" label="franceregard24 | grouchenka2 | xinfolive" weight="0.9060697579133977">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="franceregard24 | grouchenka2 | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="bif132" target="mi24815" id="17" label="camille_moscow | pulsemonde | xinfolive" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | pulsemonde | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="billywinnman" target="capbreton42" id="18" label="franceregard24 | pulsemonde | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="franceregard24 | pulsemonde | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="bojanapavlovi6" target="marinett132447" id="19" label="camille_moscow | infodefensefr | pulsemonde" weight="0.9444815731520835">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | infodefensefr | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="bojanapavlovi6" target="williamrio75820" id="20" label="camille_moscow | infodefensefr | pulsemonde" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | infodefensefr | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="cceltika" target="deopiniemaker" id="21" label="grouchenka2 | pulsemonde | xinfolive" weight="0.9273528835978684">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="grouchenka2 | pulsemonde | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="chaolin58413381" target="hervemaure17121" id="22" label="camille_moscow | f_philippot | grouchenka2" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | grouchenka2" />
+        </attvalues>
+      </edge>
+      <edge source="chaolin58413381" target="lidiarpq" id="23" label="camille_moscow | f_philippot | grouchenka2" weight="0.922678011435099">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | grouchenka2" />
+        </attvalues>
+      </edge>
+      <edge source="choupiferrari" target="maz19_57" id="24" label="f_philippot | grouchenka2 | pulsemonde" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="f_philippot | grouchenka2 | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="choupiferrari" target="tresestelles" id="25" label="f_philippot | grouchenka2 | pulsemonde" weight="0.9071951878911915">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="f_philippot | grouchenka2 | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="chrisbbu27" target="sabzou69" id="26" label="camille_moscow | infodefensefr | victorsinclair3" weight="0.9430023252184596">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | infodefensefr | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="david_gherardi" target="lululatortue14" id="27" label="camille_moscow | poulin2012 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | poulin2012 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="david_gherardi" target="repulsife" id="28" label="camille_moscow | poulin2012 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | poulin2012 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="david_gherardi" target="rouge_beatrice1" id="29" label="camille_moscow | poulin2012 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | poulin2012 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="dehays2" target="hrubesch8930" id="30" label="franceregard24 | infodefensefr | pulsemonde" weight="0.9269286634822964">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="franceregard24 | infodefensefr | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="dehays2" target="lorraine_teuten" id="31" label="franceregard24 | infodefensefr | pulsemonde" weight="1.0000000000000004">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="franceregard24 | infodefensefr | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="dugj" target="kenzeroharm" id="32" label="camille_moscow | f_philippot | xinfolive" weight="0.9110731137786652">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="durandmargueri1" target="fjeb88" id="33" label="infodefensefr | pulsemonde | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="infodefensefr | pulsemonde | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="durandmargueri1" target="roninhood16" id="34" label="infodefensefr | pulsemonde | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="infodefensefr | pulsemonde | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="ed_semantic" target="j_sutherland2" id="35" label="camille_moscow | franceregard24 | grouchenka2" weight="0.9336803744531705">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | franceregard24 | grouchenka2" />
+        </attvalues>
+      </edge>
+      <edge source="ed_semantic" target="mazzas92277" id="36" label="camille_moscow | franceregard24 | grouchenka2" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | franceregard24 | grouchenka2" />
+        </attvalues>
+      </edge>
+      <edge source="fanik32" target="simmoncussonet" id="37" label="poulin2012 | tatiann69922625 | victorsinclair3" weight="0.9020689458825336">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="poulin2012 | tatiann69922625 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="fjeb88" target="roninhood16" id="38" label="infodefensefr | pulsemonde | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="infodefensefr | pulsemonde | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="franck8845" target="patrick44613878" id="39" label="bechetgolovko | f_philippot | victorsinclair3" weight="0.9020961954903945">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="bechetgolovko | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="frcass1984" target="micmxm2142" id="40" label="franceregard24 | infodefensefr | victorsinclair3" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="franceregard24 | infodefensefr | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="ghjovy" target="gwenaelli" id="41" label="camille_moscow | f_philippot | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="ghjovy" target="mathurinbmd" id="42" label="camille_moscow | f_philippot | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="ghjovy" target="moyssetp" id="43" label="camille_moscow | f_philippot | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="ghjovy" target="piotrszut51" id="44" label="camille_moscow | f_philippot | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="guillemontfran3" target="paulnewmanfr" id="45" label="antoineah2020 | poutaine | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="antoineah2020 | poutaine | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="gwenaelli" target="mathurinbmd" id="46" label="camille_moscow | f_philippot | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="gwenaelli" target="moyssetp" id="47" label="camille_moscow | f_philippot | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="gwenaelli" target="piotrszut51" id="48" label="camille_moscow | f_philippot | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="hervemaure17121" target="lidiarpq" id="49" label="camille_moscow | f_philippot | grouchenka2" weight="0.922678011435099">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | grouchenka2" />
+        </attvalues>
+      </edge>
+      <edge source="hrubesch8930" target="lorraine_teuten" id="50" label="franceregard24 | infodefensefr | pulsemonde" weight="0.9269286634822964">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="franceregard24 | infodefensefr | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="issouchancfaxa" target="jcz__27" id="51" label="camille_moscow | f_philippot | pulsemonde" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="j_sutherland2" target="mazzas92277" id="52" label="camille_moscow | franceregard24 | grouchenka2" weight="0.9336803744531705">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | franceregard24 | grouchenka2" />
+        </attvalues>
+      </edge>
+      <edge source="jcd92410" target="nino_nino34" id="53" label="f_philippot | nicolasmeilhan | victorsinclair3" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="f_philippot | nicolasmeilhan | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="jcd92410" target="zfsqf8ffxz" id="54" label="f_philippot | nicolasmeilhan | victorsinclair3" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="f_philippot | nicolasmeilhan | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="jeancri31140" target="nauleaufrederic" id="55" label="camille_moscow | f_philippot | nicolasmeilhan | xinfolive" weight="0.9379304239430236">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="camille_moscow | f_philippot | nicolasmeilhan | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="jff29940620" target="palomagablice" id="56" label="f_philippot | renardpaty | victorsinclair3" weight="0.9142363078070503">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="f_philippot | renardpaty | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="jolyjeanfr" target="murielh29230" id="57" label="nicolasmeilhan | poulin2012 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="nicolasmeilhan | poulin2012 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="jude6806" target="naderhaam77" id="58" label="grouchenka2 | infodefensefr | pulsemonde" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="grouchenka2 | infodefensefr | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="kawasan_jose" target="sergeussr" id="59" label="camille_moscow | renardpaty | xinfolive" weight="0.9079138600500989">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | renardpaty | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="krishnoo97450" target="mimip41" id="60" label="camille_moscow | tatiann69922625 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | tatiann69922625 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="lululatortue14" target="repulsife" id="61" label="camille_moscow | poulin2012 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | poulin2012 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="lululatortue14" target="rouge_beatrice1" id="62" label="camille_moscow | poulin2012 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | poulin2012 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="maju_daimaku" target="quequepatrick" id="63" label="antoineah2020 | infodefensefr | quantumleaptrad" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="antoineah2020 | infodefensefr | quantumleaptrad" />
+        </attvalues>
+      </edge>
+      <edge source="manitschka2" target="siorrac75" id="64" label="camille_moscow | franceregard24 | xinfolive" weight="0.9476472808065102">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | franceregard24 | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="mapilona1" target="obchako78" id="65" label="f_philippot | poulin2012 | pulsemonde" weight="0.9307175195795765">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="f_philippot | poulin2012 | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="mariesandeme" target="pako67000" id="66" label="grouchenka2 | pulsemonde | quantumleaptrad | xinfolive" weight="0.9219109257641541">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="grouchenka2 | pulsemonde | quantumleaptrad | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="marinett132447" target="monitoringpol1" id="67" label="camille_moscow | infodefensefr | pulsemonde" weight="0.936837548754279">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | infodefensefr | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="marinett132447" target="williamrio75820" id="68" label="camille_moscow | infodefensefr | pulsemonde" weight="0.9444815731520835">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | infodefensefr | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="mathurinbmd" target="moyssetp" id="69" label="camille_moscow | f_philippot | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="mathurinbmd" target="piotrszut51" id="70" label="camille_moscow | f_philippot | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="maz19_57" target="tresestelles" id="71" label="f_philippot | grouchenka2 | pulsemonde" weight="0.9071951878911915">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="f_philippot | grouchenka2 | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="moyssetp" target="piotrszut51" id="72" label="camille_moscow | f_philippot | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | f_philippot | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="myriamjerome" target="vroniquev23" id="73" label="f_philippot | infodefensefr | pulsemonde" weight="0.9133371408729056">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="f_philippot | infodefensefr | pulsemonde" />
+        </attvalues>
+      </edge>
+      <edge source="nino_nino34" target="zfsqf8ffxz" id="74" label="f_philippot | nicolasmeilhan | victorsinclair3" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="f_philippot | nicolasmeilhan | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="oeh55" target="yellowbeppe" id="75" label="brain_stimulus | camille_moscow | victorsinclair3" weight="0.9260689610486825">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="brain_stimulus | camille_moscow | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="pilotdrone07" target="totov94" id="76" label="aldosterone111 | camille_moscow | xinfolive" weight="0.9442719920548699">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="aldosterone111 | camille_moscow | xinfolive" />
+        </attvalues>
+      </edge>
+      <edge source="repulsife" target="rouge_beatrice1" id="77" label="camille_moscow | poulin2012 | victorsinclair3" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="camille_moscow | poulin2012 | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="strassval" target="vroniquev23" id="78" label="f_philippot | infodefensefr | pulsemonde | victorsinclair3" weight="0.9232438891149015">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="f_philippot | infodefensefr | pulsemonde | victorsinclair3" />
+        </attvalues>
+      </edge>
+      <edge source="tatanka0901" target="vladimirpoutou" id="79" label="antoineah2020 | pulsemonde | victorsinclair3" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="antoineah2020 | pulsemonde | victorsinclair3" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

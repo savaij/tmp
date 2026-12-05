@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-05">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="n_shared_activity_bins" type="long" />
+      <attribute id="1" title="shared_activity_bins" type="string" />
+    </attributes>
+    <nodes>
+      <node id="2halumi" label="2halumi" />
+      <node id="amichiels59" label="amichiels59" />
+      <node id="barouwhyte" label="barouwhyte" />
+      <node id="capetlouis14" label="capetlouis14" />
+      <node id="curcuma66" label="curcuma66" />
+      <node id="georgesorwell2" label="georgesorwell2" />
+      <node id="jfa_flingueur" label="jfa_flingueur" />
+      <node id="patrickklumb" label="patrickklumb" />
+      <node id="serges_anagba" label="serges_anagba" />
+      <node id="sotibj" label="sotibj" />
+    </nodes>
+    <edges>
+      <edge source="2halumi" target="barouwhyte" id="0" label="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" weight="0.9430310094765277">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" />
+        </attvalues>
+      </edge>
+      <edge source="2halumi" target="capetlouis14" id="1" label="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" weight="0.9242604661252671">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" />
+        </attvalues>
+      </edge>
+      <edge source="2halumi" target="curcuma66" id="2" label="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" weight="1.0000000000000002">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" />
+        </attvalues>
+      </edge>
+      <edge source="amichiels59" target="serges_anagba" id="3" label="2026-12-03 09:30 UTC | 2026-12-03 15:30 UTC | 2026-12-04 00:00 UTC" weight="0.985943524781387">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2026-12-03 09:30 UTC | 2026-12-03 15:30 UTC | 2026-12-04 00:00 UTC" />
+        </attvalues>
+      </edge>
+      <edge source="barouwhyte" target="capetlouis14" id="4" label="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" weight="0.914437753091082">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" />
+        </attvalues>
+      </edge>
+      <edge source="barouwhyte" target="curcuma66" id="5" label="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" weight="0.9430310094765277">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" />
+        </attvalues>
+      </edge>
+      <edge source="capetlouis14" target="curcuma66" id="6" label="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" weight="0.9242604661252671">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2026-12-03 21:30 UTC | 2026-12-03 22:00 UTC | 2026-12-03 22:30 UTC" />
+        </attvalues>
+      </edge>
+      <edge source="georgesorwell2" target="patrickklumb" id="7" label="2026-12-03 17:00 UTC | 2026-12-03 18:00 UTC | 2026-12-03 22:30 UTC" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2026-12-03 17:00 UTC | 2026-12-03 18:00 UTC | 2026-12-03 22:30 UTC" />
+        </attvalues>
+      </edge>
+      <edge source="jfa_flingueur" target="sotibj" id="8" label="2026-12-03 10:30 UTC | 2026-12-03 18:00 UTC | 2026-12-03 18:30 UTC" weight="1.0">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2026-12-03 10:30 UTC | 2026-12-03 18:00 UTC | 2026-12-03 18:30 UTC" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
