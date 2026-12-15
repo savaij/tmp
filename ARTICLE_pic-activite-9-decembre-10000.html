@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le pic d’activité du 9 décembre · Le Havre</title>
+<style>
+  :root { color-scheme:light; --paper:#fbf9f3; --ink:#192c2c; --muted:#526263; --rule:#d8ddd3; --plot:#142729; --peak:#ffad67; --other:#70c6a5; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:14px/1.45 system-ui,sans-serif; }
+  main { max-width:1280px; margin:auto; padding:clamp(12px,2.7vw,28px); }
+  header { margin-bottom:15px; }
+  h1 { font:400 clamp(27px,4vw,44px)/1.04 Georgia,serif; letter-spacing:-.035em; margin:0 0 5px; }
+  p, figure { margin:0; }
+  .subtitle { color:var(--muted); }
+  .summary { display:flex; flex-wrap:wrap; align-items:baseline; gap:5px 12px; margin:10px 0 12px; }
+  .summary strong { font-size:clamp(16px,2.5vw,22px); }
+  .summary span { color:var(--muted); }
+  .chart { position:relative; background:var(--plot); color:#f1f7ed; border-radius:10px; padding:12px 9px 7px; }
+  .toolbar { display:flex; flex-wrap:wrap; gap:8px 14px; justify-content:space-between; align-items:center; padding:0 7px 5px; }
+  .legend { display:flex; flex-wrap:wrap; gap:4px 13px; font-size:12px; }
+  .legend span { display:inline-flex; gap:5px; align-items:center; }
+  .swatch { width:8px; height:8px; border-radius:2px; display:inline-block; }
+  .peak { background:var(--peak); }
+  .other { background:var(--other); }
+  .controls { display:flex; gap:4px; }
+  button { border:1px solid #5f7974; background:#20383a; color:inherit; padding:5px 9px; border-radius:5px; min-height:36px; cursor:pointer; font:inherit; font-size:12px; }
+  button[aria-pressed="true"] { background:#e4eee3; border-color:#e4eee3; color:var(--ink); }
+  button:focus-visible, canvas:focus-visible { outline:2px solid var(--peak); outline-offset:2px; }
+  canvas { display:block; width:100%; height:clamp(210px,35vw,330px); touch-action:pan-y pinch-zoom; }
+  figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:4px 10px; padding:9px 1px; color:var(--muted); font-size:12px; }
+  #readout { color:var(--ink); font-variant-numeric:tabular-nums; }
+  footer { border-top:1px solid var(--rule); padding-top:8px; margin-top:3px; color:var(--muted); font-size:12px; }
+  details p { margin-top:5px; max-width:82ch; }
+  summary { cursor:pointer; width:fit-content; color:var(--ink); }
+  .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+  @media (pointer:coarse) { button { min-height:44px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Le pic d’activité du 9 décembre</h1>
+    <p class="subtitle">La gestion d’Édouard Philippe mise en cause au Havre</p>
+    <p class="summary"><strong>1 671 retweets en 10 minutes</strong><span>De 17 h 20 à 17 h 30, heure de Paris.</span></p>
+  </header>
+  <figure>
+    <div class="chart">
+      <div class="toolbar">
+        <div class="legend" aria-label="Légende">
+          <span><i class="swatch peak" aria-hidden="true"></i>Pic · 15 h 40–18 h 40</span>
+          <span><i class="swatch other" aria-hidden="true"></i>Reste de la journée</span>
+        </div>
+        <div class="controls" role="group" aria-label="Période affichée">
+          <button id="day" type="button" aria-pressed="true">24 heures</button>
+          <button id="peak" type="button" aria-pressed="false">Zoom sur le pic</button>
+        </div>
+      </div>
+      <p class="sr-only" id="chart-help">Utilisez les flèches gauche et droite pour parcourir les tranches de dix minutes.</p>
+      <canvas id="activity" tabindex="0" role="img" aria-label="Histogramme du 9 décembre 2026, publications et retweets par tranche de dix minutes" aria-describedby="chart-help"></canvas>
+    </div>
+    <figcaption>
+      <output id="readout" aria-live="polite"></output>
+      <span>Tranches de 10 min · heure de Paris</span>
+    </figcaption>
+  </figure>
+  <footer>
+    <details>
+      <summary>Source et méthode</summary>
+      <p>Le graphique compte les publications originales retenues et les événements de retweet observés dans les données du récit 10000. Il couvre la journée du 9 décembre 2026, de minuit à minuit (heure de Paris).</p>
+      <p>La zone orange reprend les trois heures les plus actives du rapport d’inspection : 2 539 événements entre 15 h 40 et 18 h 40, sur 2 547 dans la journée (99,7 %).</p>
+      <p>Source : Institut de Veille des Récits Émergents Inauthentiques</p>
+    </details>
+  </footer>
+  <noscript>Activez JavaScript pour explorer le graphique.</noscript>
+</main>
+<script type="application/json" id="activity-data">{"posts":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0],"retweets":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47,1671,505,38,8,0,253,12,3,0,0,0,0,0,0,0,0,0,0,0,0,2,0,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"peak":[94,112],"top":104,"total":2547,"peakCount":2539}</script>
+<script>
+'use strict';
+const {posts, retweets, peak, top: maxIndex} = JSON.parse(document.getElementById('activity-data').textContent);
+const totals = posts.map((count, i) => count + retweets[i]);
+const canvas = document.getElementById('activity');
+const ctx = canvas.getContext('2d');
+const dayButton = document.getElementById('day');
+const peakButton = document.getElementById('peak');
+const readout = document.getElementById('readout');
+const number = new Intl.NumberFormat('fr-FR');
+const ceiling = Math.ceil(Math.max(...totals) / 600) * 600;
+let range = [0, totals.length], selected = maxIndex;
+let axis;
+
+function time(index, short = false) {
+  const hours = Math.floor(index / 6);
+  const minutes = index % 6 * 10;
+  return short && minutes === 0 ? hours + ' h' : hours + ' h ' + String(minutes).padStart(2, '0');
+}
+
+function updateReadout() {
+  const p = posts[selected], r = retweets[selected];
+  const span = time(selected) + '–' + time(selected + 1);
+  const pieces = [number.format(p) + ' publication' + (p > 1 ? 's' : ''),
+                  number.format(r) + ' retweet' + (r > 1 ? 's' : '')];
+  readout.textContent = span + ' · ' + number.format(p + r) + ' au total (' + pieces.join(', ') + ')';
+}
+
+function draw() {
+  const width = canvas.clientWidth, height = canvas.clientHeight;
+  if (!width || !height) return;
+  const dpr = window.devicePixelRatio || 1;
+  const pixelWidth = Math.round(width * dpr), pixelHeight = Math.round(height * dpr);
+  if (canvas.width !== pixelWidth) canvas.width = pixelWidth;
+  if (canvas.height !== pixelHeight) canvas.height = pixelHeight;
+  ctx.setTransform(pixelWidth / width, 0, 0, pixelHeight / height, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  const [start, end] = range;
+  const left = 49, right = width - 14, upper = 33, baseline = height - 27;
+  const step = (right - left) / (end - start);
+  const x = i => left + (i - start) * step;
+  const y = value => baseline - value / ceiling * (baseline - upper);
+  const visibleStart = Math.max(start, peak[0]), visibleEnd = Math.min(end, peak[1]);
+  ctx.fillStyle = '#ffad6719';
+  ctx.fillRect(x(visibleStart), upper, x(visibleEnd) - x(visibleStart), baseline - upper);
+  ctx.font = '11px system-ui';
+  ctx.textBaseline = 'middle';
+  ctx.textAlign = 'right';
+  for (let tick = 0; tick <= ceiling; tick += 600) {
+    ctx.strokeStyle = tick === 0 ? '#8ea7a0' : '#718d8657';
+    ctx.beginPath();
+    ctx.moveTo(left, y(tick));
+    ctx.lineTo(right, y(tick));
+    ctx.stroke();
+    ctx.fillStyle = '#c6d8d0';
+    ctx.fillText(number.format(tick), left - 7, y(tick));
+  }
+  for (let i = start; i < end; i++) {
+    if (!totals[i]) continue;
+    ctx.fillStyle = i >= peak[0] && i < peak[1] ? '#ffad67' : '#70c6a5';
+    const gap = Math.min(2, step * 0.22);
+    ctx.fillRect(x(i) + gap / 2, y(totals[i]), step - gap, baseline - y(totals[i]));
+  }
+  const cursorX = x(selected + 0.5);
+  const cursorY = y(totals[selected]);
+  ctx.strokeStyle = '#f2f8eb';
+  ctx.setLineDash([3, 3]);
+  ctx.beginPath();
+  ctx.moveTo(cursorX, upper);
+  ctx.lineTo(cursorX, baseline);
+  ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = '#f2f8eb';
+  ctx.beginPath();
+  ctx.arc(cursorX, cursorY, 3, 0, 2 * Math.PI);
+  ctx.fill();
+  ctx.textAlign = 'center';
+  const labelX = Math.min(right - 30, Math.max(left + 30, cursorX));
+  ctx.fillText(time(selected), labelX, upper - 12);
+  const ticks = range[0] === 0
+    ? (width < 525 ? [0, 36, 72, 108, 144] : [0, 24, 48, 72, 96, 120, 144])
+    : [start, start + 6, start + 12, end];
+  ctx.fillStyle = '#c6d8d0';
+  for (const tick of ticks) {
+    ctx.textAlign = tick === start ? 'left' : tick === end ? 'right' : 'center';
+    ctx.fillText(time(tick, true), x(tick), baseline + 14);
+  }
+  axis = {left, right, step};
+}
+
+function select(index) {
+  const next = Math.min(range[1] - 1, Math.max(range[0], index));
+  if (next === selected) return;
+  selected = next;
+  updateReadout();
+  draw();
+}
+
+function setPeriod(zoomed) {
+  range = zoomed ? peak : [0, totals.length];
+  if (selected < range[0] || selected >= range[1]) selected = maxIndex;
+  dayButton.setAttribute('aria-pressed', String(!zoomed));
+  peakButton.setAttribute('aria-pressed', String(zoomed));
+  updateReadout();
+  draw();
+}
+
+function selectAt(event) {
+  if (!axis) return;
+  const x = event.clientX - canvas.getBoundingClientRect().left;
+  if (x >= axis.left && x <= axis.right) {
+    select(range[0] + Math.floor((x - axis.left) / axis.step));
+  }
+}
+
+canvas.addEventListener('pointermove', event => {
+  if (event.pointerType === 'mouse') selectAt(event);
+});
+canvas.addEventListener('click', selectAt);
+canvas.addEventListener('keydown', event => {
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+  event.preventDefault();
+  select(selected + (event.key === 'ArrowLeft' ? -1 : 1));
+});
+dayButton.addEventListener('click', () => setPeriod(false));
+peakButton.addEventListener('click', () => setPeriod(true));
+new ResizeObserver(draw).observe(canvas);
+updateReadout();
+</script>
+</body>
+</html>
